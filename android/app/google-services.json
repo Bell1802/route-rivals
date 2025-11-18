@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "919707239056",
+    "project_id": "racingsocialapp",
+    "storage_bucket": "racingsocialapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:919707239056:android:34702af5b1a7419009ce15",
+        "android_client_info": {
+          "package_name": "com.example.racing_social_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWLxVBI6eU5xehM_WNGJfGJaqW-jSBZcI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

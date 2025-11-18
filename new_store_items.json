@@ -1,0 +1,74 @@
+[
+  {
+    "id": "streak_freeze",
+    "name": "Streak Freeze",
+    "description": "Prevents your daily streak from breaking for one day.",
+    "price": 50,
+    "iconUrl": "https://example.com/streak_freeze_icon.png",
+    "type": "consumable",
+    "quantity": 1
+  },
+  {
+    "id": "energy_boost_small",
+    "name": "Small Energy Boost",
+    "description": "Grants 1 extra energy for a race.",
+    "price": 20,
+    "iconUrl": "https://example.com/energy_boost_small_icon.png",
+    "type": "energy_boost",
+    "quantity": 1
+  },
+  {
+    "id": "energy_boost_large",
+    "name": "Large Energy Boost",
+    "description": "Grants 3 extra energy for races.",
+    "price": 50,
+    "iconUrl": "https://example.com/energy_boost_large_icon.png",
+    "type": "energy_boost",
+    "quantity": 3
+  },
+  {
+    "id": "route_reroll_single",
+    "name": "Single Route Reroll",
+    "description": "Reroll one generated route in a race.",
+    "price": 30,
+    "iconUrl": "https://example.com/route_reroll_icon.png",
+    "type": "route_reroll",
+    "quantity": 1
+  },
+  {
+    "id": "route_reroll_pack",
+    "name": "Route Reroll Pack",
+    "description": "Get 5 route rerolls.",
+    "price": 120,
+    "iconUrl": "https://example.com/route_reroll_pack_icon.png",
+    "type": "route_reroll",
+    "quantity": 5
+  },
+  {
+    "id": "cosmetic_racing_stripes",
+    "name": "Racing Stripes",
+    "description": "Customize your avatar with cool racing stripes.",
+    "price": 100,
+    "iconUrl": "https://example.com/racing_stripes_icon.png",
+    "type": "cosmetic",
+    "quantity": 1
+  },
+  {
+    "id": "cosmetic_neon_glow",
+    "name": "Neon Glow",
+    "description": "Add a vibrant neon glow to your avatar.",
+    "price": 150,
+    "iconUrl": "https://example.com/neon_glow_icon.png",
+    "type": "cosmetic",
+    "quantity": 1
+  },
+  {
+    "id": "cosmetic_golden_helmet",
+    "name": "Golden Helmet",
+    "description": "A prestigious golden helmet for your avatar.",
+    "price": 200,
+    "iconUrl": "https://example.com/golden_helmet_icon.png",
+    "type": "cosmetic",
+    "quantity": 1
+  }
+]
